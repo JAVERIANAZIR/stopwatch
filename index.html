@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pro Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="stopwatch-card">
+      <div class="top-row">
+        <div>
+          <p class="eyebrow">Precision Timing</p>
+          <h1>Pro Stopwatch</h1>
+        </div>
+        <span id="statusBadge" class="status-badge">Ready</span>
+      </div>
+
+      <div class="display" id="display">00:00:00.00</div>
+
+      <div class="controls">
+        <button id="startPauseBtn" class="primary">Start</button>
+        <button id="lapBtn" class="secondary">Lap</button>
+        <button id="resetBtn" class="ghost">Reset</button>
+      </div>
+
+      <div class="lap-header">
+        <span>Laps</span>
+        <span id="lapCount">0</span>
+      </div>
+      <ul id="laps" class="laps"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
